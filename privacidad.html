@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad - SiscontaBackup</title><style>body{font-family:Segoe UI,Arial,sans-serif;max-width:820px;margin:0 auto;padding:32px 20px;color:#1e293b;line-height:1.6}
+header{border-bottom:3px solid #c2007b;margin-bottom:24px;padding-bottom:12px}header a{color:#c2007b;text-decoration:none;font-weight:600}
+h1,h2{color:#1e293b}h3{color:#c2007b;margin-top:28px}a{color:#c2007b}code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+footer{margin-top:40px;font-size:13px;color:#64748b;border-top:1px solid #e2e8f0;padding-top:12px}</style></head><body>
+<header><a href="./">SISCONTA: Sistema de Respaldo</a> · <a href="privacidad.html">Política de privacidad</a></header>
+<h2>Política de privacidad de SiscontaBackup</h2>
+<p><em>Última actualización: 3 de diciembre de 2026</em></p>
+
+<p>SiscontaBackup (también llamado «SISCONTA: Sistema de Respaldo») es un programa de escritorio para Windows de
+<strong>Sisconta</strong> que respalda la base de datos SQL Server del software contable SISCONTA. Esta política explica
+qué datos usa el programa y cómo los trata, en particular cuando el usuario conecta su cuenta de Google Drive o de
+Microsoft OneDrive para guardar allí sus respaldos.</p>
+
+<h3>1. Qué datos usa SiscontaBackup</h3>
+<ul>
+  <li><strong>Archivos de respaldo (.bak)</strong> de la base de datos SISCONTA, generados en el equipo del usuario.</li>
+  <li><strong>Datos de conexión al SQL Server</strong> (servidor, base de datos, usuario). La contraseña se guarda cifrada en el propio equipo.</li>
+  <li><strong>Si el usuario conecta Google Drive:</strong> su dirección de correo de Google (solo para mostrar qué cuenta está conectada)
+      y acceso <strong>únicamente a los archivos que SiscontaBackup crea</strong> en su Drive (permiso <code>drive.file</code>).
+      SiscontaBackup no puede ver, leer ni modificar ningún otro archivo del Drive.</li>
+  <li><strong>Si el usuario conecta OneDrive:</strong> su nombre de cuenta de Microsoft (para mostrar qué cuenta está conectada) y acceso
+      a archivos de OneDrive para crear la carpeta «SISCONTA Respaldos» y subir allí los respaldos.</li>
+</ul>
+
+<h3>2. Para qué se usan</h3>
+<p>Únicamente para: subir los archivos de respaldo a la carpeta «SISCONTA Respaldos» del propio usuario, comprobar que la subida
+quedó completa, listar los respaldos que el programa subió y, solo si el usuario lo configura, borrar los respaldos antiguos que el
+mismo programa subió. SiscontaBackup no lee, copia ni borra ningún otro contenido de la nube.</p>
+
+<h3>3. Dónde se guardan y quién los ve</h3>
+<ul>
+  <li>Los respaldos quedan en la cuenta de Google Drive u OneDrive <strong>del propio usuario</strong>. Sisconta no tiene acceso a esa cuenta.</li>
+  <li>La autorización de Google o Microsoft (token de acceso) se guarda <strong>cifrada en el equipo del usuario</strong> (cifrado de Windows, DPAPI)
+      y nunca se envía a Sisconta ni a terceros.</li>
+  <li>SiscontaBackup <strong>no envía datos a servidores de Sisconta</strong>. Las únicas comunicaciones por internet son con Google o Microsoft
+      (para subir los respaldos) y, si el usuario lo configura, con su propio servidor FTP.</li>
+  <li>Sisconta <strong>no vende, no comparte y no usa</strong> estos datos para publicidad, perfiles ni entrenamiento de modelos de inteligencia artificial.</li>
+</ul>
+
+<h3>4. Datos de usuario de Google</h3>
+<p>El uso que hace SiscontaBackup de la información recibida de las API de Google y su transferencia a cualquier otra aplicación
+cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Datos del Usuario de los
+Servicios de las API de Google</a>, incluidos los requisitos de Uso Limitado.</p>
+
+<h3>5. Cómo desconectar la cuenta y eliminar los datos</h3>
+<ul>
+  <li>En SiscontaBackup: botón <strong>☁ Nube…</strong> &gt; <strong>Desconectar</strong>. Se borra la autorización guardada en el equipo.</li>
+  <li>Google: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>
+      &gt; «SISCONTA: Sistema de Respaldo» &gt; Quitar acceso.</li>
+  <li>Microsoft: <a href="https://account.live.com/consent/Manage" target="_blank" rel="noopener">account.live.com/consent/Manage</a>
+      (cuentas personales) o el portal «Mis aplicaciones» de su empresa.</li>
+  <li>Los respaldos ya subidos permanecen en la nube del usuario hasta que él mismo los borre.</li>
+</ul>
+
+<h3>6. Contacto</h3>
+<p>Sisconta · <a href="https://sisconta.cl/contacto/">sisconta.cl/contacto</a> · (56 2) 2323 0115 · gabrielfmd190@gmail.com</p>
+
+<footer>Sisconta · <a href="https://sisconta.cl">sisconta.cl</a> · (56 2) 2323 0115</footer>
+</body></html>
